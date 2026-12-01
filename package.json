@@ -1,0 +1,13 @@
+{
+  "name": "memory-poker",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Memory Poker, a memorization and five-card poker game for one or two players.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}
